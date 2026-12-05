@@ -1,3 +1,99 @@
+# Prompt Log
+
+This file records the prompts used to develop Think First as an AI-assisted university deliverable. The purpose of this project is to explore how AI can help students learn without becoming too dependent on it.
+
+## Prompt 1 - Initial project setup
+
+I want to build a web application called Think First for a university project focused on AI, education, and independent critical thinking.
+
+**Project purpose**
+
+Think First is an AI learning assistant designed to help college students solve problems independently rather than relying on AI to provide complete answers. Unlike traditional AI chatbots, it encourages students to explain their reasoning, work through problems, and understand concepts before receiving a complete solution.
+
+**Technology stack**
+
+- Next.js with App Router
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- Lucide React icons
+
+Use stable, compatible versions of all dependencies.
+
+**Design requirements**
+
+Create a modern, minimal, professional interface that feels like a polished educational SaaS application. Take design inspiration from ChatGPT, Linear, and Notion without directly copying their interfaces.
+
+- Clean typography and generous spacing
+- Neutral colors with a subtle indigo accent
+- Light and dark mode support
+- Fully responsive layout
+- Accessible components and keyboard navigation
+- Subtle transitions and animations
+- Avoid excessive gradients, decorative elements, and unnecessary visual clutter
+
+**Application layout**
+
+Create a collapsible sidebar containing:
+
+- Think First branding
+- New learning session button
+- Previous learning sessions
+- About Think First
+- Theme toggle
+
+The main workspace should contain:
+
+- A welcoming heading: "What are you learning today?"
+- Supporting text: "Understand the problem. Think it through. Learn the solution."
+- A large input where students can describe their problem
+- An additional input asking what they have already tried
+- Suggested learning topics, including programming, mathematics, science, and general problem-solving
+- A button to start a learning session
+
+**Core learning experience**
+
+Design the application around four learning stages:
+
+1. Understand the problem — Ask the student what they are struggling with and what they have already attempted.
+2. Explore and receive guidance — Provide progressive hints and conceptual explanations rather than immediately revealing the answer.
+3. Explain your reasoning — Encourage the student to describe their thought process and proposed solution.
+4. Review and reflect — Allow the student to review a complete solution, understand why it works, and reflect on what they learned.
+
+Students should have options to request a hint, receive a conceptual explanation, view a worked example, or review the full solution. The interface should encourage independent thinking without unnecessarily restricting students who need additional support.
+
+**Prototype requirements**
+
+This is an academic prototype, not a production application. Do not integrate an actual AI API, authentication system, or database yet.
+
+Instead, create a simulated learning experience using predefined responses and local state. Include a small demonstration involving a programming problem where a loop skips the final item in an array.
+
+Clearly identify the application as an interactive educational prototype so users understand that the AI responses are simulated.
+
+**Code quality**
+
+- Use reusable React components.
+- Maintain a clean and scalable folder structure.
+- Separate mock data, types, components, and application logic.
+- Avoid unnecessary dependencies.
+- Use semantic HTML and accessible form controls.
+- Make sure the application builds successfully without TypeScript or linting errors.
+
+**Documentation**
+
+Create a README.md explaining the project, its purpose, technology stack, folder structure, and local development instructions.
+
+Create a PROMPT_LOG.md file and record this entire initial prompt verbatim. This is required for my university assignment, which evaluates the prompts used to develop AI-assisted deliverables.
+
+**Implementation scope**
+
+For this first phase, focus on initializing the project, establishing the design system, building the application layout, and creating the initial learning workspace.
+
+Do not introduce unnecessary features or expand the project beyond its educational purpose.
+
+Begin by inspecting the current directory, then initialize and implement the application. Run the appropriate build and validation commands when finished, and summarize what was implemented and any remaining issues.
+
+
 ## Prompt 2 - Project structure
 
 **Code organization**
@@ -297,3 +393,14 @@ The website should:
 Compare the final website to these requirements and identify anything that is missing.
 
 Do not add unnecessary features. The main goal is to demonstrate how AI could be designed to help students learn without doing all of their thinking for them.
+
+
+## Project Links
+
+**Live website**
+
+https://think-first-blush.vercel.app/
+
+**GitHub repository**
+
+https://github.com/Goobber33/Think-First
